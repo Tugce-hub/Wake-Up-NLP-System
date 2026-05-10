@@ -1,0 +1,5 @@
+data/
+augmented/
+*.wav
+*.mp3
+.venv/

@@ -1,0 +1,50 @@
+==================================================================
+  HEY PAKİZE – PIPELINE REPORT
+  Generated : 2026-03-14 22:17:45
+==================================================================
+
+── AUDIO CONFIG ─────────────────────────────────────────────────
+  Sample rate      : 16000 Hz
+  Target duration  : 2.0 s  (32000 samples)
+  VAD threshold    : 20 dB  (aggressive)
+
+── FEATURE CONFIG ───────────────────────────────────────────────
+  MFCC bands       : 13
+  Feature channels : 39  (13 MFCC + 13 Δ + 13 ΔΔ)
+  Time frames      : 87  (pad/truncate)
+  Feature vector   : 3393  (flattened, 1D per sample)
+  Time averaged    : NO  ← temporal structure preserved
+
+── RAW DATA ─────────────────────────────────────────────────────
+  Positive raw files : 126
+  Negative raw files : 247
+
+── AUGMENTATION ─────────────────────────────────────────────────
+  Variants per clip  : 7  ['original', 'white_noise_2pct', 'white_noise_5pct', 'pitch_up2', 'pitch_down2', 'time_stretch_slow', 'time_stretch_fast']
+    original                : 373 clips
+    pitch_down2             : 373 clips
+    pitch_up2               : 373 clips
+    time_stretch_fast       : 373 clips
+    time_stretch_slow       : 373 clips
+    white_noise_2pct        : 373 clips
+    white_noise_5pct        : 373 clips
+
+── DATASET SUMMARY ──────────────────────────────────────────────
+  Total samples    : 2611
+  Positive (label=1): 882
+  Negative (label=0): 1729
+  Neg/Pos ratio    : 1.96
+
+── OUTPUT FILES ─────────────────────────────────────────────────
+  Feature CSV  : /Users/barisaslan/Desktop/WakeUpProject/hey_pakize/features/features_mfcc39.csv
+  t-SNE plot   : /Users/barisaslan/Desktop/WakeUpProject/hey_pakize/reports/tsne_plot.png
+  This report  : /Users/barisaslan/Desktop/WakeUpProject/hey_pakize/reports/pipeline_report.txt
+
+── PERFORMANCE ──────────────────────────────────────────────────
+  Workers          : 10 (ProcessPoolExecutor)
+  Total time       : 30.1 s
+  Throughput       : 86.8 samples/s
+
+==================================================================
+Pipeline tamamlandı ✅
+==================================================================

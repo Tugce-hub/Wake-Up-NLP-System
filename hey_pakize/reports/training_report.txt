@@ -1,0 +1,47 @@
+============================================================
+  HEY PAKİZE – EĞİTİM RAPORU
+  Tarih : 2026-03-14 22:24:19
+============================================================
+
+── VERİ ──────────────────────────────────────────────────
+  Toplam örnek  : 2611
+  Pozitif       : 882
+  Negatif       : 1729
+  Feature boyutu: 3393
+  Train/Test    : 2088/523 (80/20%)
+
+── MODEL ─────────────────────────────────────────────────
+  Algoritma     : SVM (sklearn.svm.SVC)
+  Kernel        : RBF
+  C             : 10.0
+  Gamma         : scale
+  class_weight  : balanced
+  probability   : True  (predict_proba etkin)
+
+── SONUÇLAR ──────────────────────────────────────────────
+  Test Accuracy : 0.9560
+  Weighted F1   : 0.9556
+  CV F1 (5-fold): 0.9664 ± 0.0132
+
+── SINIFLANDIRMA RAPORU ──────────────────────────────────
+                          precision    recall  f1-score   support
+
+             Negatif (0)       0.95      0.99      0.97       346
+Pozitif / Hey Pakize (1)       0.97      0.90      0.93       177
+
+                accuracy                           0.96       523
+               macro avg       0.96      0.94      0.95       523
+            weighted avg       0.96      0.96      0.96       523
+
+── CONFUSION MATRIX ──────────────────────────────────────
+  [[TN=341  FP=5]
+   [FN=18  TP=159]]
+
+── ÇIKTILAR ──────────────────────────────────────────────
+  Model  : /Users/barisaslan/Desktop/WakeUpProject/hey_pakize/models/svm_model.pkl
+  Scaler : /Users/barisaslan/Desktop/WakeUpProject/hey_pakize/models/scaler.pkl
+
+  Toplam süre : 35.2 s
+============================================================
+Eğitim tamamlandı ✅
+============================================================
